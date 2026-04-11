@@ -5,7 +5,7 @@ export type ProductCategory =
   | "ice-cream"
   | "fruits";
 
-export type ProductTag = "ללא סוכר" | "ללא גלוטן" | "קיטו" | "טבעוני";
+export type ProductTag = "ללא סוכר" | "ללא גלוטן" | "קיטו";
 
 export interface Product {
   id: string;

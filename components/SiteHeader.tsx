@@ -1,6 +1,6 @@
 "use client";
 
-const JOTFORM_URL = "https://www.jotform.com/form/242925242856058";
+import { JOTFORM_URL } from "@/lib/links";
 
 const navLinks = [
   { label: "בית", href: "#hero" },

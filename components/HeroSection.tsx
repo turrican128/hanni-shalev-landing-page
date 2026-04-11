@@ -3,9 +3,7 @@
 import { motion } from "framer-motion";
 import { ProductCard } from "./ProductCard";
 import { productById } from "@/lib/products";
-
-const JOTFORM_URL = "https://www.jotform.com/form/242925242856058";
-const WHATSAPP_URL = "https://wa.me/972544953990";
+import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
 
 const STRIP_PRODUCT_IDS = [
   "red-velvet-lulu",
@@ -105,7 +103,7 @@ export function HeroSection() {
               border: "1.5px solid var(--color-primary)",
             }}
           >
-            שלחו הודעה בוואטסאפ →
+            שלחו הודעה בוואטסאפ ←
           </a>
         </motion.div>
 

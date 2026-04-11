@@ -1,9 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-
-const JOTFORM_URL = "https://www.jotform.com/form/242925242856058";
-const WHATSAPP_URL = "https://wa.me/972544953990";
+import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
 
 const STEPS = [
   "ממלאים את הטופס עם המוצרים שבחרתם",
@@ -82,7 +80,7 @@ export function OrderCTA() {
               border: "1.5px solid var(--color-primary)",
             }}
           >
-            שאלו בוואטסאפ →
+            שאלו בוואטסאפ ←
           </a>
         </div>
 

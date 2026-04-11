@@ -1,8 +1,6 @@
 "use client";
 
-const WHATSAPP_URL = "https://wa.me/972544953990";
-const WHATSAPP_DISPLAY = "054-495-3990";
-const INSTAGRAM_URL = "https://www.instagram.com/hannyshalev/";
+import { WHATSAPP_URL, WHATSAPP_DISPLAY, INSTAGRAM_URL } from "@/lib/links";
 
 export function SiteFooter() {
   return (

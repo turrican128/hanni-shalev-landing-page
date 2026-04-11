@@ -7,8 +7,7 @@ import {
   CATEGORY_ORDER,
   productsByCategory,
 } from "@/lib/products";
-
-const JOTFORM_URL = "https://www.jotform.com/form/242925242856058";
+import { JOTFORM_URL } from "@/lib/links";
 
 export function ProductsSection() {
   return (

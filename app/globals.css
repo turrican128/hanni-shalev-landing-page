@@ -178,9 +178,6 @@ body {
   .organic-gradient {
     background: linear-gradient(135deg, #FDFCFB 0%, #F5F5DC 100%);
   }
-  .pill-shape {
-    border-radius: 9999px;
-  }
   .text-balance {
     text-wrap: balance;
   }
