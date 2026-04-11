@@ -4,21 +4,21 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    name: "יואב כ.",
-    role: "מפיק עצמאי",
-    text: "אחרי שנה של ניסוי וטעייה, סוף סוף הבנתי למה הסאונד שלי נשמע 'נכון'. הקורס פתח לי את הראש.",
+    name: "מיכל ל.",
+    role: "אימא לילדים",
+    text: "סוף סוף מצאתי פתרון שמאפשר לי להגיש לארוחות של הילדים משהו בריא, ללא סוכר, ובכל זאת הם אוהבים את זה. פשוט מדהים.",
     id: "USER_001",
   },
   {
-    name: "מיה ר.",
-    role: "מוזיקאית ומפיקה",
-    text: "הגישה ה'למה' ולא רק ה'איך' שינתה את כל האופן שבו אני מתקרבת לסשן הפקה.",
+    name: "יוסי ש.",
+    role: "חובב קיטו",
+    text: "השילוב בין הנוחות של אוכל קפוא לבין רכיבים נקיים ללא סוכר הוא בדיוק מה שחיפשתי. הטעם ביתי ואותנטי.",
     id: "USER_002",
   },
   {
-    name: "רן א.",
-    role: "מפיק FL Studio",
-    text: "הטרק הראשון שהוצאתי אחרי הקורס קיבל פידבק שלא קיבלתי על שום דבר שעשיתי לפני כן.",
+    name: "דנה ב.",
+    role: "סוכרת",
+    text: "אני יכולה לאכול בלב שקט בלי לדאוג מרמות הסוכר. השירות אדיב והמשלוחים מהירים. מומלץ בחום!",
     id: "USER_003",
   },
 ];
@@ -34,89 +34,87 @@ export function Testimonials() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
       >
-        <span className="h-px flex-1 max-w-16 bg-neon-cyan/30" />
+        <span className="h-px flex-1 max-w-16 bg-primary/30" />
         <span
-          className="font-orbitron text-[10px] tracking-[0.4em] uppercase"
-          style={{ color: "#00FFFF66" }}
+          className="font-assistant text-[12px] tracking-wide uppercase font-semibold"
+          style={{ color: "var(--color-primary)" }}
         >
-          // TESTIMONIALS
+          ביקורות
         </span>
-        <span className="h-px flex-1 max-w-16 bg-neon-cyan/30" />
+        <span className="h-px flex-1 max-w-16 bg-primary/30" />
       </motion.div>
 
       <motion.h2
-        className="text-3xl md:text-4xl font-black text-center mb-16"
+        className="text-3xl md:text-4xl font-black text-center mb-16 text-foreground"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
       >
-        מה אומרים{" "}
-        <span className="text-neon-cyan text-glow-cyan">המפיקים</span>
+        מה הלקוחות שלנו{" "}
+        <span className="text-primary">מספרים</span>
       </motion.h2>
 
       <div className="space-y-5">
         {testimonials.map((t, i) => (
           <motion.div
             key={t.name}
-            className="relative group overflow-hidden"
+            className="relative group overflow-hidden rounded-2xl"
             style={{
-              background: "rgba(255,255,255,0.02)",
-              border: "1px solid rgba(0,255,255,0.1)",
+              background: "rgba(45, 90, 39, 0.02)",
+              border: "1px solid rgba(45, 90, 39, 0.1)",
             }}
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.15 }}
           >
-            {/* CRT top bar */}
+            {/* Top bar */}
             <div
               className="flex items-center justify-between px-5 py-2 border-b"
               style={{
-                borderColor: "rgba(0,255,255,0.1)",
-                background: "rgba(0,255,255,0.03)",
+                borderColor: "rgba(45, 90, 39, 0.1)",
+                background: "rgba(45, 90, 39, 0.03)",
               }}
             >
               <span
-                className="font-orbitron text-[9px] tracking-[0.35em] uppercase"
-                style={{ color: "#00FFFF55" }}
+                className="font-assistant text-[10px] tracking-wide uppercase font-medium"
+                style={{ color: "var(--color-primary)" }}
               >
-                {t.id}
+                לקוח מאושר {t.id}
               </span>
               <span
-                className="font-orbitron text-[9px] tracking-wider uppercase"
-                style={{ color: "#00FFFF33" }}
+                className="font-assistant text-[10px] tracking-wide uppercase"
+                style={{ color: "var(--color-secondary)" }}
               >
-                VERIFIED ▶
+                מאומת ✓
               </span>
             </div>
 
             <div className="relative px-6 py-5 ps-8">
               {/* Giant faded quote mark */}
               <span
-                className="font-orbitron font-black text-8xl leading-none absolute top-2 end-6 select-none pointer-events-none"
-                style={{ color: "#00FFFF", opacity: 0.06 }}
+                className="font-assistant font-black text-8xl leading-none absolute top-2 end-6 select-none pointer-events-none"
+                style={{ color: "var(--color-primary)", opacity: 0.06 }}
               >
                 "
               </span>
 
-              <p className="text-white/70 text-base leading-relaxed mb-4 relative z-10">
+              <p className="text-foreground/80 text-base leading-relaxed mb-4 relative z-10 font-assistant">
                 &quot;{t.text}&quot;
               </p>
 
               <footer className="flex items-center gap-3">
                 <div
                   className="w-6 h-px"
-                  style={{ background: "#FF00FF", boxShadow: "0 0 6px #FF00FF" }}
+                  style={{ background: "var(--color-primary)" }}
                 />
                 <span
-                  className="font-bold text-sm"
-                  style={{ color: "#FF00FF", textShadow: "0 0 8px #FF00FF44" }}
+                  className="font-bold text-sm text-primary"
                 >
                   {t.name}
                 </span>
                 <span
-                  className="font-orbitron text-[10px] tracking-wider uppercase"
-                  style={{ color: "#ffffff33" }}
+                  className="font-assistant text-[10px] tracking-wide uppercase text-foreground/40"
                 >
                   · {t.role}
                 </span>
@@ -126,7 +124,7 @@ export function Testimonials() {
             {/* Hover border glow */}
             <div
               className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-              style={{ border: "1px solid rgba(0,255,255,0.25)", boxShadow: "inset 0 0 20px rgba(0,255,255,0.03)" }}
+              style={{ border: "1px solid rgba(45, 90, 39, 0.2)", boxShadow: "inset 0 0 20px rgba(45, 90, 39, 0.03)" }}
             />
           </motion.div>
         ))}

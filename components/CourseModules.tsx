@@ -5,39 +5,39 @@ import { motion } from "framer-motion";
 const modules = [
   {
     num: "01",
-    title: "מכונות תופים רטרו",
-    desc: "LinnDrum, TR-808 — איך לבנות גרוב שנות ה-80 אמיתי עם ה-step sequencer של FL.",
-    color: "#FF00FF",
+    title: "ללא סוכר מעובד",
+    desc: "שימוש בממתיקים טבעיים ובריאים ששומרים על טעם עשיר בלי להקפיץ את רמות הסוכר בדם.",
+    color: "var(--color-primary)",
   },
   {
     num: "02",
-    title: "בייסליין סינתי",
-    desc: "Moog-style בייסליינים עם Sytrus ו-Vital — גלידה סינתטית שתגרום לרצפה לרעוד.",
-    color: "#00FFFF",
+    title: "מתאים לקיטו (Keto)",
+    desc: "דגש על שומנים בריאים ומינימום פחמימות, כדי שתוכלו להישאר במצב קיטו בלי להתפשר על הטעם.",
+    color: "var(--color-leaf-green)",
   },
   {
     num: "03",
-    title: "פדים ואטמוספרה",
-    desc: "שכבות Pad עשירות עם Chorus, Reverb ו-Tape Saturation ליצירת מרחב קינמטי.",
-    color: "#BF00FF",
+    title: "רכיבים טבעיים בלבד",
+    desc: "בלי חומרים משמרים, צבעים מלאכותיים או תוספים כימיים. רק מה שהטבע נתן לנו.",
+    color: "var(--color-secondary)",
   },
   {
     num: "04",
-    title: "ליד ואריה",
-    desc: "מלודיות Lead חדות עם Arp, Glide ו-Pitch Bend שנשמעות ישר מ-1984.",
-    color: "#FF00FF",
+    title: "בישול ביתי מסורתי",
+    desc: "שומרים על התחושה של אוכל של אמא - הכנה ידנית, אהבה והרבה תשומת לב לפרטים הקטנים.",
+    color: "var(--color-primary)",
   },
   {
     num: "05",
-    title: "מיקס רטרו",
-    desc: "Compression וינטג׳, EQ אנלוגי ו-Tape Delay — איך לגרום למיקס להישמע ישן בצורה הנכונה.",
-    color: "#00FFFF",
+    title: "נוחות מקסימלית",
+    desc: "אוכל בריא שמוכן לדקות ספורות. פשוט להוציא מהמקפיא, לחמם וליהנות מארוחה שלמה.",
+    color: "var(--color-leaf-green)",
   },
   {
     num: "06",
-    title: "פרויקט מסיים",
-    desc: "בנו טרק Synthwave שלם מאפס — ומוכן לשיתוף.",
-    color: "#BF00FF",
+    title: "איכות ללא פשרות",
+    desc: "כל מנה עוברת בקרת איכות קפדנית כדי להבטיח שהיא בריאה, טעימה ובטוחה לצריכה.",
+    color: "var(--color-secondary)",
   },
 ];
 
@@ -52,100 +52,96 @@ export function CourseModules() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
       >
-        <span className="h-px flex-1 max-w-16 bg-neon-cyan/30" />
+        <span className="h-px flex-1 max-w-16 bg-primary/30" />
         <span
-          className="font-orbitron text-[10px] tracking-[0.4em] uppercase"
-          style={{ color: "#00FFFF66" }}
+          className="font-assistant text-[12px] tracking-wide uppercase font-semibold"
+          style={{ color: "var(--color-primary)" }}
         >
-          // COURSE MODULES
+          הערכים שלנו
         </span>
-        <span className="h-px flex-1 max-w-16 bg-neon-cyan/30" />
+        <span className="h-px flex-1 max-w-16 bg-primary/30" />
       </motion.div>
 
       <motion.h2
-        className="text-3xl md:text-4xl font-black text-center mb-3"
+        className="text-3xl md:text-4xl font-black text-center mb-3 text-foreground"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
       >
-        מה{" "}
-        <span className="text-neon-magenta text-glow-magenta">תלמדו</span>{" "}
-        בקורס
+        למה לבחור ב{" "}
+        <span className="text-primary">קפואים מהבית?</span>
       </motion.h2>
 
       <motion.p
-        className="text-center text-sm mb-16 font-orbitron tracking-widest uppercase"
-        style={{ color: "#ffffff33" }}
+        className="text-center text-sm mb-16 font-assistant text-foreground/60"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
         transition={{ delay: 0.2 }}
       >
-        6 מודולים · מ-0 לטרק גמור
+        שילוב מושלם של בריאות, נוחות וטעם ביתי
       </motion.p>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {modules.map((mod, i) => (
           <motion.div
             key={mod.title}
-            className="group relative overflow-hidden"
+            className="group relative overflow-hidden rounded-2xl pill-shape-lg"
             style={{
-              background: "rgba(255,255,255,0.025)",
-              border: `1px solid ${mod.color}22`,
+              background: "rgba(45, 90, 39, 0.03)",
+              border: `1px solid rgba(45, 90, 39, 0.1)`,
+              borderRadius: "1.5rem"
             }}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.08, duration: 0.5 }}
-            whileHover={{ borderColor: `${mod.color}55` }}
+            whileHover={{ borderColor: "var(--color-primary)" }}
           >
-            {/* Terminal top bar */}
+            {/* Top accent bar */}
             <div
               className="flex items-center gap-2 px-4 py-2 border-b"
               style={{
-                borderColor: `${mod.color}22`,
-                background: `${mod.color}08`,
+                borderColor: "rgba(45, 90, 39, 0.1)",
+                background: "rgba(45, 90, 39, 0.05)",
               }}
             >
               <span
-                className="font-orbitron text-[9px] tracking-[0.3em] uppercase"
-                style={{ color: `${mod.color}88` }}
+                className="font-assistant text-[10px] tracking-wide uppercase font-medium"
+                style={{ color: mod.color }}
               >
-                MODULE_{mod.num}
+                יתרון_{mod.num}
               </span>
               <div className="flex-1" />
-              {/* Terminal dots */}
-              <span className="w-2 h-2 rounded-full" style={{ background: `${mod.color}44` }} />
-              <span className="w-2 h-2 rounded-full" style={{ background: `${mod.color}66` }} />
-              <span className="w-2 h-2 rounded-full" style={{ background: `${mod.color}99` }} />
+              <div className="flex gap-1">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary/30" />
+                <span className="w-1.5 h-1.5 rounded-full bg-primary/60" />
+                <span className="w-1.5 h-1.5 rounded-full bg-primary" />
+              </div>
             </div>
 
-            <div className="p-5 pt-4">
+            <div className="p-6 pt-5">
               {/* Module number - large faded */}
               <span
-                className="font-orbitron font-black text-5xl leading-none select-none block mb-3"
-                style={{ color: mod.color, opacity: 0.12 }}
+                className="font-assistant font-black text-5xl leading-none select-none block mb-3 opacity-10"
+                style={{ color: mod.color }}
               >
                 {mod.num}
               </span>
 
               <h3
-                className="font-bold text-base mb-2 -mt-8"
-                style={{ color: mod.color, textShadow: `0 0 10px ${mod.color}44` }}
+                className="font-bold text-lg mb-2"
+                style={{ color: mod.color }}
               >
                 {mod.title}
               </h3>
-              <p className="text-white/45 text-sm leading-relaxed">{mod.desc}</p>
+              <p className="text-foreground/70 text-sm leading-relaxed font-assistant">{mod.desc}</p>
             </div>
 
-            {/* Corner accent */}
+            {/* Organic bottom accent */}
             <div
-              className="absolute bottom-0 left-0 w-8 h-px"
-              style={{ background: mod.color, boxShadow: `0 0 6px ${mod.color}` }}
-            />
-            <div
-              className="absolute bottom-0 left-0 h-8 w-px"
-              style={{ background: mod.color, boxShadow: `0 0 6px ${mod.color}` }}
+              className="absolute bottom-0 right-0 w-12 h-1"
+              style={{ background: mod.color }}
             />
           </motion.div>
         ))}
