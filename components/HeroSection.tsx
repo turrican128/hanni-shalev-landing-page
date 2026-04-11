@@ -121,6 +121,7 @@ export function HeroSection() {
               variant="mini"
               href="#products"
               target="_self"
+              eager
             />
           ))}
         </motion.div>

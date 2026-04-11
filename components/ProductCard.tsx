@@ -7,6 +7,7 @@ interface ProductCardProps {
   variant?: "full" | "mini";
   href: string;
   target?: "_blank" | "_self";
+  eager?: boolean;
 }
 
 export function ProductCard({
@@ -14,9 +15,11 @@ export function ProductCard({
   variant = "full",
   href,
   target = "_blank",
+  eager = false,
 }: ProductCardProps) {
   const isMini = variant === "mini";
   const rel = target === "_blank" ? "noopener noreferrer" : undefined;
+  const hasImage = product.imageFilename !== null;
 
   return (
     <a
@@ -35,7 +38,7 @@ export function ProductCard({
         e.currentTarget.style.borderColor = "rgba(45, 90, 39, 0.1)";
       }}
     >
-      {/* Image area with placeholder */}
+      {/* Image area */}
       <div
         className="relative flex items-center justify-center"
         style={{
@@ -44,17 +47,31 @@ export function ProductCard({
           color: "rgba(45, 90, 39, 0.3)",
           fontSize: isMini ? "2.5rem" : "3rem",
         }}
-        aria-hidden
+        aria-hidden={hasImage ? undefined : true}
       >
-        <span>{product.emoji}</span>
-        {product.imageFilename === null && (
-          <span
-            className="font-assistant absolute bottom-2 left-1/2 -translate-x-1/2 text-[10px] tracking-wider"
-            style={{ color: "rgba(45, 90, 39, 0.5)" }}
-          >
-            תמונה בקרוב
-          </span>
+        {hasImage ? (
+          <img
+            src={`/products/${product.imageFilename}`}
+            alt={product.name}
+            loading={eager ? undefined : "lazy"}
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        ) : (
+          <>
+            <span>{product.emoji}</span>
+            <span
+              className="font-assistant absolute bottom-2 left-1/2 -translate-x-1/2 text-[10px] tracking-wider"
+              style={{ color: "rgba(45, 90, 39, 0.5)" }}
+            >
+              תמונה בקרוב
+            </span>
+          </>
         )}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#F5F5DC]/60"
+        />
       </div>
 
       {/* Body */}

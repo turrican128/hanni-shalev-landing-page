@@ -41,6 +41,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# raw product source images — processed to public/products/*.webp via npm run process:images
+public/products/raw/*
+!public/products/raw/.gitkeep
+
 # claude code / superpowers brainstorm companion
 /.claude/
 /.superpowers/
