@@ -1,6 +1,7 @@
 "use client";
 
 import { JOTFORM_URL } from "@/lib/links";
+import { assetUrl } from "@/lib/assetUrl";
 
 const navLinks = [
   { label: "בית", href: "#hero" },
@@ -18,7 +19,7 @@ export function SiteHeader() {
         {/* Right: Brand logo */}
         <a href="#hero" className="block select-none" aria-label="קפואים מהבית — חזרה לראש העמוד">
           <img
-            src="/brand/logo.png"
+            src={assetUrl("/brand/logo.png")}
             alt="קפואים מהבית"
             width={520}
             height={312}

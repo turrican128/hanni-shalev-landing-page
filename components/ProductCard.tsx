@@ -1,6 +1,7 @@
 "use client";
 
 import type { Product } from "@/lib/products";
+import { assetUrl } from "@/lib/assetUrl";
 
 interface ProductCardProps {
   product: Product;
@@ -51,7 +52,7 @@ export function ProductCard({
       >
         {hasImage ? (
           <img
-            src={`/products/${product.imageFilename}`}
+            src={assetUrl(`/products/${product.imageFilename}`)}
             alt={product.name}
             loading={eager ? undefined : "lazy"}
             decoding="async"

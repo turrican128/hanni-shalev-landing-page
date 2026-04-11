@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { assetUrl } from "@/lib/assetUrl";
 
 export function AboutHani() {
   const [imageFailed, setImageFailed] = useState(false);
@@ -26,7 +27,7 @@ export function AboutHani() {
           >
             {!imageFailed && (
               <img
-                src="/about/hani-shalev.jpeg"
+                src={assetUrl("/about/hani-shalev.jpeg")}
                 alt="חני שלו — מייסדת קפואים מהבית"
                 className="absolute inset-0 w-full h-full object-cover"
                 onError={() => setImageFailed(true)}

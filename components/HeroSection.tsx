@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ProductCard } from "./ProductCard";
 import { productById } from "@/lib/products";
 import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
+import { assetUrl } from "@/lib/assetUrl";
 
 const STRIP_PRODUCT_IDS = [
   "red-velvet-lulu",
@@ -38,7 +39,7 @@ export function HeroSection() {
       <div className="relative z-10 max-w-3xl mx-auto w-full">
         {/* Brand logo — hero centerpiece */}
         <motion.img
-          src="/brand/logo.png"
+          src={assetUrl("/brand/logo.png")}
           alt="קפואים מהבית"
           width={520}
           height={312}
