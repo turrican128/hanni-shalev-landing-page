@@ -15,14 +15,15 @@ export function SiteHeader() {
       <div className="absolute inset-0 bg-background/80 backdrop-blur-md" />
 
       <div className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        {/* Right: Brand */}
-        <a href="#hero" className="flex flex-col leading-none gap-0.5 select-none">
-          <span className="font-assistant text-[11px] tracking-wide uppercase text-secondary font-medium">
-            פינוקים ביתיים
-          </span>
-          <span className="font-assistant font-black text-2xl tracking-tight text-primary">
-            קפואים מהבית
-          </span>
+        {/* Right: Brand logo */}
+        <a href="#hero" className="block select-none" aria-label="קפואים מהבית — חזרה לראש העמוד">
+          <img
+            src="/brand/logo.png"
+            alt="קפואים מהבית"
+            width={520}
+            height={312}
+            className="h-12 md:h-14 w-auto"
+          />
         </a>
 
         {/* Center: nav links */}

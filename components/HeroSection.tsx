@@ -36,12 +36,24 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 max-w-3xl mx-auto w-full">
-        {/* Tiny label */}
+        {/* Brand logo — hero centerpiece */}
+        <motion.img
+          src="/brand/logo.png"
+          alt="קפואים מהבית"
+          width={520}
+          height={312}
+          className="mx-auto mb-4 h-32 md:h-40 w-auto drop-shadow-[0_4px_16px_rgba(0,0,0,0.08)]"
+          initial={{ opacity: 0, y: -16, scale: 0.96 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+        />
+
+        {/* Tiny tagline */}
         <motion.div
           className="flex items-center justify-center gap-3 mb-6"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
+          transition={{ delay: 0.3 }}
         >
           <span className="h-px w-10 bg-primary/30" />
           <span className="font-assistant text-[12px] tracking-wide uppercase text-primary font-semibold">
