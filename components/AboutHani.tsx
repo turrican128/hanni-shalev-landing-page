@@ -26,7 +26,7 @@ export function AboutHani() {
           >
             {!imageFailed && (
               <img
-                src="/about/hani.jpg"
+                src="/about/hani-shalev.png"
                 alt="חני שלו — מייסדת קפואים מהבית"
                 className="absolute inset-0 w-full h-full object-cover"
                 onError={() => setImageFailed(true)}
