@@ -80,7 +80,7 @@ export function ProductsSection() {
                   className="font-assistant text-xs md:text-sm font-semibold hover:underline whitespace-nowrap"
                   style={{ color: "var(--color-secondary)" }}
                 >
-                  כל ה{meta.label} →
+                  כל ה{meta.label} ←
                 </a>
               </div>
 
@@ -117,7 +117,7 @@ export function ProductsSection() {
               "linear-gradient(135deg, var(--color-primary) 0%, var(--color-leaf-green) 100%)",
           }}
         >
-          ראו את כל המוצרים בטופס ההזמנה ↗
+          ראו את כל המוצרים בטופס ההזמנה ↖
         </a>
       </motion.div>
     </section>
