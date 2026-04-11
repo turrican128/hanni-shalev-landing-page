@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "process:images": "node scripts/process-product-images.mjs"
+    "process:images": "node scripts/process-product-images.mjs",
+    "extract:mhtml": "node scripts/extract-mhtml-images.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.2.0",

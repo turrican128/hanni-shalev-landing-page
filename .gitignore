@@ -45,6 +45,9 @@ next-env.d.ts
 public/products/raw/*
 !public/products/raw/.gitkeep
 
+# scratch / source-of-truth assets (MHTML archives, extracted unmatched images, etc.)
+/reference/
+
 # claude code / superpowers brainstorm companion
 /.claude/
 /.superpowers/

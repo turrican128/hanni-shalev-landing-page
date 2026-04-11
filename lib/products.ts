@@ -49,7 +49,7 @@ export const PRODUCTS: Product[] = [
     price: 109,
     category: "cakes",
     tags: ["ללא סוכר", "ללא גלוטן"],
-    imageFilename: null,
+    imageFilename: "red-velvet-lulu.webp",
     emoji: "🍰",
   },
   {
@@ -59,7 +59,7 @@ export const PRODUCTS: Product[] = [
     price: 95,
     category: "cakes",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "krembo-galit.webp",
     emoji: "🧁",
   },
   {
@@ -69,7 +69,7 @@ export const PRODUCTS: Product[] = [
     price: 94,
     category: "cakes",
     tags: ["ללא סוכר", "קיטו"],
-    imageFilename: null,
+    imageFilename: "oreo-cheesecake-tufina.webp",
     emoji: "🎂",
   },
   // ─── Savory ────────────────────────────────────
@@ -80,7 +80,7 @@ export const PRODUCTS: Product[] = [
     price: 65,
     category: "savory",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "pizza-base-galit.webp",
     emoji: "🍕",
   },
   {
@@ -90,7 +90,7 @@ export const PRODUCTS: Product[] = [
     price: 60,
     category: "savory",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "burekas-cheese-galit.webp",
     emoji: "🥟",
   },
   {
@@ -100,7 +100,7 @@ export const PRODUCTS: Product[] = [
     price: 38,
     category: "savory",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "burger-bun-galit.webp",
     emoji: "🍔",
   },
   // ─── Cookies ───────────────────────────────────
@@ -111,7 +111,7 @@ export const PRODUCTS: Product[] = [
     price: 63,
     category: "cookies",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "rugelach-chocolate-tufina.webp",
     emoji: "🥐",
   },
   {
@@ -121,7 +121,7 @@ export const PRODUCTS: Product[] = [
     price: 54,
     category: "cookies",
     tags: ["ללא סוכר", "קיטו"],
-    imageFilename: null,
+    imageFilename: "bounty-bars-tufina.webp",
     emoji: "🍫",
   },
   {
@@ -131,7 +131,7 @@ export const PRODUCTS: Product[] = [
     price: 55,
     category: "cookies",
     tags: ["ללא סוכר"],
-    imageFilename: null,
+    imageFilename: "butter-cookies-galit.webp",
     emoji: "🍪",
   },
   // ─── Ice cream ─────────────────────────────────
@@ -177,7 +177,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: null,
+    imageFilename: "red-raspberry.webp",
     emoji: "🍓",
   },
   {
@@ -188,7 +188,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: null,
+    imageFilename: "blueberries.webp",
     emoji: "🫐",
   },
   {
@@ -199,7 +199,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: null,
+    imageFilename: "black-raspberry.webp",
     emoji: "🖤",
   },
 ];
