@@ -22,12 +22,12 @@ const ALIASES = [
   { productId: "rugelach-chocolate-tufina",    match: ["רוגלך שוקולד", "רוגלך"] },
   { productId: "bounty-bars-tufina",           match: ["חטיפי באונטי", "באונטי"] },
   { productId: "butter-cookies-galit",         match: ["עוגיות חמאה"] },
-  { productId: "pistachio-ice-cream-monk",     match: ["גלידת פיסטוק", "גלידה פיסטוק"] },
-  { productId: "peanut-butter-ice-cream-monk", match: ["גלידת חמאת בוטנים", "גלידה חמאת בוטנים"] },
-  { productId: "halva-ice-cream-monk",         match: ["גלידת חלווה", "גלידה חלווה", "גלידת חלבה"] },
   { productId: "red-raspberry",                match: ["פטל אדום קפוא"] },
   { productId: "blueberries",                  match: ["אוכמניות קפוא", "אוכמניות כחולות"] },
   { productId: "black-raspberry",              match: ["פטל שחור קפוא"] },
+  { productId: "vanilla-mascarpone-bar-lulu",  match: ["וניל מסקרפונה"] },
+  { productId: "red-chocolate-raspberry-bar-lulu", match: ["שוקולטה אדומה"] },
+  { productId: "tiramisu-pistachio-bar-lulu",  match: ["טירמיסו פיסטוק"] },
 ];
 
 function decodeQuotedPrintable(str) {

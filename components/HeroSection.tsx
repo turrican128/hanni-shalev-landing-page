@@ -7,7 +7,7 @@ import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
 
 const STRIP_PRODUCT_IDS = [
   "red-velvet-lulu",
-  "halva-ice-cream-monk",
+  "tiramisu-pistachio-bar-lulu",
   "burekas-cheese-galit",
 ];
 
@@ -71,7 +71,7 @@ export function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          עוגות, גלידה ומאפים בעבודת יד — ללא סוכר, ללא קמח, טעם של פעם.
+          עוגות, פסי קטו ומאפים בעבודת יד — ללא סוכר, ללא קמח, טעם של פעם.
         </motion.p>
 
         {/* CTA pair */}

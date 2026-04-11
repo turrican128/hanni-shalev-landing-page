@@ -2,7 +2,7 @@ export type ProductCategory =
   | "cakes"
   | "savory"
   | "cookies"
-  | "ice-cream"
+  | "keto-bars"
   | "fruits";
 
 export type ProductTag = "ללא סוכר" | "ללא גלוטן" | "קיטו";
@@ -28,7 +28,7 @@ export const CATEGORIES: Record<ProductCategory, CategoryMeta> = {
   cakes: { label: "העוגות", emoji: "🍰" },
   savory: { label: "מאפים מלוחים", emoji: "🥐" },
   cookies: { label: "פינוקים ועוגיות", emoji: "🍪" },
-  "ice-cream": { label: "גלידה קטוגנית", emoji: "🍦" },
+  "keto-bars": { label: "פסי עוגה קטוגניים", emoji: "🍫" },
   fruits: { label: "פירות קפואים", emoji: "🫐" },
 };
 
@@ -36,7 +36,7 @@ export const CATEGORY_ORDER: ProductCategory[] = [
   "cakes",
   "savory",
   "cookies",
-  "ice-cream",
+  "keto-bars",
   "fruits",
 ];
 
@@ -134,39 +134,36 @@ export const PRODUCTS: Product[] = [
     imageFilename: "butter-cookies-galit.webp",
     emoji: "🍪",
   },
-  // ─── Ice cream ─────────────────────────────────
+  // ─── Keto bar cakes ────────────────────────────
   {
-    id: "pistachio-ice-cream-monk",
-    name: "גלידת פיסטוק",
-    producer: "MonkPureKeto",
-    price: 70,
-    priceSuffix: "/½ ליטר",
-    category: "ice-cream",
+    id: "vanilla-mascarpone-bar-lulu",
+    name: "פס וניל מסקרפונה",
+    producer: "לולו בייקרי",
+    price: 99,
+    category: "keto-bars",
     tags: ["ללא סוכר", "קיטו"],
-    imageFilename: null,
-    emoji: "🍨",
+    imageFilename: "vanilla-mascarpone-bar-lulu.webp",
+    emoji: "🍰",
   },
   {
-    id: "peanut-butter-ice-cream-monk",
-    name: "גלידת חמאת בוטנים",
-    producer: "MonkPureKeto",
-    price: 70,
-    priceSuffix: "/½ ליטר",
-    category: "ice-cream",
+    id: "red-chocolate-raspberry-bar-lulu",
+    name: "פס שוקולטה אדומה פטל",
+    producer: "לולו בייקרי",
+    price: 99,
+    category: "keto-bars",
     tags: ["ללא סוכר", "קיטו"],
-    imageFilename: null,
-    emoji: "🥜",
+    imageFilename: "red-chocolate-raspberry-bar-lulu.webp",
+    emoji: "🍫",
   },
   {
-    id: "halva-ice-cream-monk",
-    name: "גלידת חלווה",
-    producer: "MonkPureKeto",
-    price: 70,
-    priceSuffix: "/½ ליטר",
-    category: "ice-cream",
+    id: "tiramisu-pistachio-bar-lulu",
+    name: "פס טירמיסו פיסטוק",
+    producer: "לולו בייקרי",
+    price: 99,
+    category: "keto-bars",
     tags: ["ללא סוכר", "קיטו"],
-    imageFilename: null,
-    emoji: "🍦",
+    imageFilename: "tiramisu-pistachio-bar-lulu.webp",
+    emoji: "🎂",
   },
   // ─── Frozen fruits ─────────────────────────────
   {
