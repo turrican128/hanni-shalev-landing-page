@@ -1,11 +1,12 @@
 "use client";
 
-import { cn } from "@/lib/utils";
+import { JOTFORM_URL } from "@/lib/links";
 
 const navLinks = [
   { label: "בית", href: "#hero" },
-  { label: "למה אנחנו", href: "#problem" },
-  { label: "היתרונות", href: "#modules" },
+  { label: "עלינו", href: "#about" },
+  { label: "המוצרים", href: "#products" },
+  { label: "הזמנה", href: "#order" },
 ];
 
 export function SiteHeader() {
@@ -15,14 +16,14 @@ export function SiteHeader() {
 
       <div className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         {/* Right: Brand */}
-        <div className="flex flex-col leading-none gap-0.5 select-none">
+        <a href="#hero" className="flex flex-col leading-none gap-0.5 select-none">
           <span className="font-assistant text-[11px] tracking-wide uppercase text-secondary font-medium">
-            בריאות וטעם
+            פינוקים ביתיים
           </span>
           <span className="font-assistant font-black text-2xl tracking-tight text-primary">
             קפואים מהבית
           </span>
-        </div>
+        </a>
 
         {/* Center: nav links */}
         <nav aria-label="ניווט ראשי" className="hidden gap-8 md:flex">
@@ -38,9 +39,11 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        {/* Left: CTA */}
+        {/* Left: CTA → JotForm (new tab) */}
         <a
-          href="#lead-form"
+          href={JOTFORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className="font-assistant text-sm font-bold px-6 py-2.5 rounded-full bg-primary text-white transition-all duration-300 hover:bg-leaf-green shadow-organic"
         >
           הזמינו עכשיו

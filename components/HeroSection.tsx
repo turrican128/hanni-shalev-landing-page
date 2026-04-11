@@ -1,16 +1,27 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { ProductCard } from "./ProductCard";
+import { productById } from "@/lib/products";
+import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
+
+const STRIP_PRODUCT_IDS = [
+  "red-velvet-lulu",
+  "halva-ice-cream-monk",
+  "burekas-cheese-galit",
+];
 
 export function HeroSection() {
-  const scrollToForm = () => {
-    document.getElementById("lead-form")?.scrollIntoView({ behavior: "smooth" });
-  };
+  const stripProducts = STRIP_PRODUCT_IDS
+    .map((id) => productById(id))
+    .filter((p): p is NonNullable<ReturnType<typeof productById>> => Boolean(p));
 
   return (
-    <section id="hero" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4 text-center organic-gradient">
-
-      {/* Organic shapes in background */}
+    <section
+      id="hero"
+      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4 text-center organic-gradient pt-24 pb-20"
+    >
+      {/* Organic background shapes */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <motion.div
           className="absolute -top-20 -right-20 w-96 h-96 bg-secondary/30 rounded-full blur-3xl"
@@ -24,10 +35,8 @@ export function HeroSection() {
         />
       </div>
 
-      {/* ── Content ── */}
-      <div className="relative z-10 max-w-3xl mx-auto">
-
-        {/* Section label */}
+      <div className="relative z-10 max-w-3xl mx-auto w-full">
+        {/* Tiny label */}
         <motion.div
           className="flex items-center justify-center gap-3 mb-6"
           initial={{ opacity: 0, y: -20 }}
@@ -36,77 +45,85 @@ export function HeroSection() {
         >
           <span className="h-px w-10 bg-primary/30" />
           <span className="font-assistant text-[12px] tracking-wide uppercase text-primary font-semibold">
-            בריאות · טעם · איכות
+            · יצרנים קטנים · כחול־לבן · איכות ·
           </span>
           <span className="h-px w-10 bg-primary/30" />
         </motion.div>
 
-        {/* Main headline */}
+        {/* Headline (serif) */}
         <motion.h1
-          className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6 text-foreground"
+          className="font-serif-display text-4xl md:text-6xl lg:text-7xl leading-tight mb-6 text-foreground"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
         >
-          <span className="text-primary">הדרך הטעימה</span>{" "}
-          <span className="text-foreground">לאכילה בריאה.</span>
+          סוף סוף פינוק שאפשר
           <br />
-          <span className="text-secondary">ללא סוכר. ללא פשרות.</span>
+          <span style={{ color: "var(--color-primary)" }}>
+            לאכול בלב שקט.
+          </span>
         </motion.h1>
 
-        {/* Subtext */}
+        {/* Sub */}
         <motion.p
-          className="text-foreground/70 text-lg md:text-xl mb-12 leading-relaxed max-w-2xl mx-auto font-assistant"
+          className="text-foreground/70 text-lg md:text-xl mb-10 leading-relaxed max-w-2xl mx-auto font-assistant"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          מגלים מחדש את העונג של אוכל ביתי קפוא ששומר על הבריאות שלכם.
-          מתאים לתזונה קיטו, לסוכרתיים ולכל מי שרוצה לאכול נכון בלי לוותר על הטעם.
+          עוגות, גלידה ומאפים בעבודת יד — ללא סוכר, ללא קמח, טעם של פעם.
         </motion.p>
 
-        {/* CTA */}
+        {/* CTA pair */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
+          className="flex flex-col sm:flex-row gap-3 justify-center items-center mb-16"
+          initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.8 }}
         >
-          <button
-            onClick={scrollToForm}
-            className="font-assistant text-lg font-bold px-12 py-4 transition-all duration-300 cursor-pointer rounded-full text-white shadow-organic"
+          <a
+            href={JOTFORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-assistant text-base md:text-lg font-bold px-10 py-4 rounded-full text-white shadow-organic w-full sm:w-auto text-center transition-all duration-300 hover:-translate-y-0.5"
             style={{
-              background: "linear-gradient(135deg, var(--color-primary) 0%, var(--color-leaf-green) 100%)",
-            }}
-            onMouseEnter={(e) => {
-              const el = e.currentTarget as HTMLButtonElement;
-              el.style.transform = "scale(1.05)";
-            }}
-            onMouseLeave={(e) => {
-              const el = e.currentTarget as HTMLButtonElement;
-              el.style.transform = "scale(1)";
+              background:
+                "linear-gradient(135deg, var(--color-primary) 0%, var(--color-leaf-green) 100%)",
             }}
           >
-            אני רוצה להזמין עכשיו
-          </button>
+            הזמינו עכשיו בטופס ↗
+          </a>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-assistant text-base md:text-lg font-bold px-10 py-4 rounded-full w-full sm:w-auto text-center bg-transparent transition-all duration-300 hover:bg-primary/5"
+            style={{
+              color: "var(--color-primary)",
+              border: "1.5px solid var(--color-primary)",
+            }}
+          >
+            שלחו הודעה בוואטסאפ ←
+          </a>
         </motion.div>
 
-        {/* Scroll indicator */}
+        {/* Floating product strip — scrolls to #products on click */}
         <motion.div
-          className="mt-16 flex flex-col items-center gap-2"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.4 }}
+          className="grid grid-cols-3 gap-3 sm:gap-4 max-w-md mx-auto"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.0 }}
         >
-          <span className="font-assistant text-[10px] tracking-widest uppercase text-foreground/30">
-            גללו למטה
-          </span>
-          <motion.div
-            className="w-px h-8 bg-gradient-to-b from-primary/50 to-transparent"
-            animate={{ scaleY: [0.3, 1, 0.3] }}
-            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-          />
+          {stripProducts.map((product) => (
+            <ProductCard
+              key={product.id}
+              product={product}
+              variant="mini"
+              href="#products"
+              target="_self"
+            />
+          ))}
         </motion.div>
-
       </div>
     </section>
   );
