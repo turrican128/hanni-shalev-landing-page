@@ -146,6 +146,7 @@
   /* Font family */
   --font-family-assistant: 'Assistant', sans-serif;
   --font-family-heebo: 'Heebo', sans-serif;
+  --font-family-serif: 'Frank Ruhl Libre', serif;
 
   /* Box shadows */
   --shadow-organic: 0 4px 20px rgba(45, 90, 39, 0.1), 0 2px 10px rgba(45, 90, 39, 0.05);
@@ -168,6 +169,11 @@ body {
 @layer utilities {
   .font-assistant {
     font-family: 'Assistant', sans-serif;
+  }
+  .font-serif-display {
+    font-family: 'Frank Ruhl Libre', serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
   }
   .organic-gradient {
     background: linear-gradient(135deg, #FDFCFB 0%, #F5F5DC 100%);

@@ -1,0 +1,213 @@
+export type ProductCategory =
+  | "cakes"
+  | "savory"
+  | "cookies"
+  | "ice-cream"
+  | "fruits";
+
+export type ProductTag = "ללא סוכר" | "ללא גלוטן" | "קיטו" | "טבעוני";
+
+export interface Product {
+  id: string;
+  name: string;
+  producer: string | null;
+  price: number;
+  priceSuffix?: string;
+  category: ProductCategory;
+  tags: ProductTag[];
+  imageFilename: string | null;
+  emoji: string;
+}
+
+export interface CategoryMeta {
+  label: string;
+  emoji: string;
+}
+
+export const CATEGORIES: Record<ProductCategory, CategoryMeta> = {
+  cakes: { label: "העוגות", emoji: "🍰" },
+  savory: { label: "מאפים מלוחים", emoji: "🥐" },
+  cookies: { label: "פינוקים ועוגיות", emoji: "🍪" },
+  "ice-cream": { label: "גלידה קטוגנית", emoji: "🍦" },
+  fruits: { label: "פירות קפואים", emoji: "🫐" },
+};
+
+export const CATEGORY_ORDER: ProductCategory[] = [
+  "cakes",
+  "savory",
+  "cookies",
+  "ice-cream",
+  "fruits",
+];
+
+export const PRODUCTS: Product[] = [
+  // ─── Cakes ─────────────────────────────────────
+  {
+    id: "red-velvet-lulu",
+    name: "עוגת רד ולווט",
+    producer: "לולו בייקרי",
+    price: 109,
+    category: "cakes",
+    tags: ["ללא סוכר", "ללא גלוטן"],
+    imageFilename: null,
+    emoji: "🍰",
+  },
+  {
+    id: "krembo-galit",
+    name: "עוגת קרמבו",
+    producer: "גלית & גלבוע",
+    price: 95,
+    category: "cakes",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🧁",
+  },
+  {
+    id: "oreo-cheesecake-tufina",
+    name: "עוגת גבינה אוראו",
+    producer: "תופינה",
+    price: 94,
+    category: "cakes",
+    tags: ["ללא סוכר", "קיטו"],
+    imageFilename: null,
+    emoji: "🎂",
+  },
+  // ─── Savory ────────────────────────────────────
+  {
+    id: "pizza-base-galit",
+    name: "תחתיות פיצה אפויות",
+    producer: "גלית & גלבוע",
+    price: 65,
+    category: "savory",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🍕",
+  },
+  {
+    id: "burekas-cheese-galit",
+    name: "בורקיטס גבינה",
+    producer: "גלית & גלבוע",
+    price: 60,
+    category: "savory",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🥟",
+  },
+  {
+    id: "burger-bun-galit",
+    name: "לחמניית המבורגר",
+    producer: "גלית & גלבוע",
+    price: 38,
+    category: "savory",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🍔",
+  },
+  // ─── Cookies ───────────────────────────────────
+  {
+    id: "rugelach-chocolate-tufina",
+    name: "רוגלך שוקולד",
+    producer: "תופינה",
+    price: 63,
+    category: "cookies",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🥐",
+  },
+  {
+    id: "bounty-bars-tufina",
+    name: "חטיפי באונטי",
+    producer: "תופינה",
+    price: 54,
+    category: "cookies",
+    tags: ["ללא סוכר", "קיטו"],
+    imageFilename: null,
+    emoji: "🍫",
+  },
+  {
+    id: "butter-cookies-galit",
+    name: "עוגיות חמאה",
+    producer: "גלית & גלבוע",
+    price: 55,
+    category: "cookies",
+    tags: ["ללא סוכר"],
+    imageFilename: null,
+    emoji: "🍪",
+  },
+  // ─── Ice cream ─────────────────────────────────
+  {
+    id: "pistachio-ice-cream-monk",
+    name: "גלידת פיסטוק",
+    producer: "MonkPureKeto",
+    price: 70,
+    priceSuffix: "/½ ליטר",
+    category: "ice-cream",
+    tags: ["ללא סוכר", "קיטו"],
+    imageFilename: null,
+    emoji: "🍨",
+  },
+  {
+    id: "peanut-butter-ice-cream-monk",
+    name: "גלידת חמאת בוטנים",
+    producer: "MonkPureKeto",
+    price: 70,
+    priceSuffix: "/½ ליטר",
+    category: "ice-cream",
+    tags: ["ללא סוכר", "קיטו"],
+    imageFilename: null,
+    emoji: "🥜",
+  },
+  {
+    id: "halva-ice-cream-monk",
+    name: "גלידת חלווה",
+    producer: "MonkPureKeto",
+    price: 70,
+    priceSuffix: "/½ ליטר",
+    category: "ice-cream",
+    tags: ["ללא סוכר", "קיטו"],
+    imageFilename: null,
+    emoji: "🍦",
+  },
+  // ─── Frozen fruits ─────────────────────────────
+  {
+    id: "red-raspberry",
+    name: "פטל אדום קפוא",
+    producer: null,
+    price: 52,
+    priceSuffix: "/ק״ג",
+    category: "fruits",
+    tags: [],
+    imageFilename: null,
+    emoji: "🍓",
+  },
+  {
+    id: "blueberries",
+    name: "אוכמניות כחולות קפואות",
+    producer: null,
+    price: 40,
+    priceSuffix: "/ק״ג",
+    category: "fruits",
+    tags: [],
+    imageFilename: null,
+    emoji: "🫐",
+  },
+  {
+    id: "black-raspberry",
+    name: "פטל שחור קפוא",
+    producer: null,
+    price: 38,
+    priceSuffix: "/ק״ג",
+    category: "fruits",
+    tags: [],
+    imageFilename: null,
+    emoji: "🖤",
+  },
+];
+
+export function productsByCategory(category: ProductCategory): Product[] {
+  return PRODUCTS.filter((p) => p.category === category);
+}
+
+export function productById(id: string): Product | undefined {
+  return PRODUCTS.find((p) => p.id === id);
+}
