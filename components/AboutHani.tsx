@@ -75,7 +75,7 @@ export function AboutHani() {
           <div className="flex items-center gap-3 mb-4">
             <span className="h-px w-10 bg-primary/30" />
             <span
-              className="font-assistant text-[12px] tracking-wide uppercase font-semibold"
+              className="font-assistant text-base md:text-lg tracking-wide font-semibold"
               style={{ color: "var(--color-primary)" }}
             >
               · הכירו את חני ·
