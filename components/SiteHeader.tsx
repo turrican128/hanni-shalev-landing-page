@@ -17,7 +17,7 @@ export function SiteHeader() {
 
       <div className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         {/* Right: Brand logo */}
-        <a href="#hero" className="block select-none" aria-label="קפואים מהבית — חזרה לראש העמוד">
+        <a href="#hero" className="block select-none" aria-label="קפואים מהבית - חזרה לראש העמוד">
           <img
             src={assetUrl("/brand/logo.png")}
             alt="קפואים מהבית"
