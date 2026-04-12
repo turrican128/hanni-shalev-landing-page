@@ -22,7 +22,7 @@ const VALUES: Value[] = [
   {
     icon: "🔬",
     title: "קיטו אמיתי",
-    body: "לא \"דל סוכר\" ולא \"ללא תוספת סוכר\". 0 סוכרים פשוטים. מתאים לסוכרתיים ולקיטוגנים אמיתיים.",
+    body: "לא 'דל סוכר' ולא 'ללא תוספת סוכר' – פשוט אפס סוכרים פשוטים, פתרון מדויק לסוכרתיים ולקיטוגנים שמקפידים על תזונה נקייה.",
   },
   {
     icon: "🚚",
@@ -33,7 +33,7 @@ const VALUES: Value[] = [
 
 export function WhyUsSection() {
   return (
-    <section id="why-us" className="py-28 px-4 max-w-5xl mx-auto">
+    <section id="why-us" className="py-16 px-4 max-w-5xl mx-auto">
       {/* Section label */}
       <motion.div
         className="flex items-center justify-center gap-4 mb-6"
