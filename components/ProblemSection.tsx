@@ -52,7 +52,7 @@ export function ProblemSection() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
       >
-        אם אתם מזהים את עצמכם באחד מהתיאורים האלה - אתם במקום הנכון.
+        אם אחד מהתיאורים האלה נשמע לכם מוכר - אתם יכולים להפסיק לחפש. הגעתם למקום הנכון❤️
       </motion.h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
