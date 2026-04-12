@@ -1,21 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ProductCard } from "./ProductCard";
-import { productById } from "@/lib/products";
 import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
 import { assetUrl } from "@/lib/assetUrl";
 
-const STRIP_PRODUCT_IDS = [
-  "red-velvet-lulu",
-  "tiramisu-pistachio-bar-lulu",
-  "burekas-cheese-galit",
+const PRESENT_IMAGES = [
+  "present_a.jpeg",
+  "present_b.jpeg",
+  "present_c.jpeg",
+  "present_d.jpeg",
 ];
 
 export function HeroSection() {
-  const stripProducts = STRIP_PRODUCT_IDS
-    .map((id) => productById(id))
-    .filter((p): p is NonNullable<ReturnType<typeof productById>> => Boolean(p));
 
   return (
     <section
@@ -118,22 +114,25 @@ export function HeroSection() {
           </a>
         </motion.div>
 
-        {/* Floating product strip — scrolls to #products on click */}
+        {/* Present images strip */}
         <motion.div
-          className="grid grid-cols-3 gap-3 sm:gap-4 max-w-md mx-auto"
+          className="grid grid-cols-4 gap-3 sm:gap-4 max-w-lg mx-auto"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.0 }}
         >
-          {stripProducts.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              variant="mini"
-              href="#products"
-              target="_self"
-              eager
-            />
+          {PRESENT_IMAGES.map((filename) => (
+            <div
+              key={filename}
+              className="overflow-hidden rounded-2xl shadow-organic aspect-square border-2 border-white outline outline-1 outline-primary/15"
+            >
+              <img
+                src={assetUrl(`/products/${filename}`)}
+                alt=""
+                className="h-full w-full object-cover"
+                loading="eager"
+              />
+            </div>
           ))}
         </motion.div>
       </div>
