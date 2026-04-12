@@ -87,7 +87,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "burekas-cheese-galit",
-    name: "בורקיטס גבינה",
+    name: "מארז בורקס גבינה קטוגני",
     producer: "גלית & גלבוע",
     price: 60,
     category: "savory",
