@@ -11,8 +11,8 @@ interface Audience {
 const AUDIENCES: Audience[] = [
   {
     icon: "👩‍⚕️",
-    title: "אתם על קיטו",
-    body: "נמאס לכם לוותר על פינוקים? כאן תמצאו עשרות עוגות ומאפים טעימים באמת - בלי להפר את המצב הקיטוגני.",
+    title: "נבחרת הקיטו (Keto Friendly)",
+    body: "ללא סוכר, ללא קמח, ממתיקים וקמחים מאושרים לתזונה. מינימום פחמימות, עבודת יד באהבה וללא פשרה, עם מקסימום טעם.",
   },
   {
     icon: "🩸",
@@ -29,23 +29,6 @@ const AUDIENCES: Audience[] = [
 export function ProblemSection() {
   return (
     <section id="audience" className="py-28 px-4 max-w-5xl mx-auto">
-      {/* Section label */}
-      <motion.div
-        className="flex items-center justify-center gap-4 mb-6"
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        viewport={{ once: true }}
-      >
-        <span className="h-px flex-1 max-w-16 bg-primary/30" />
-        <span
-          className="font-assistant text-[12px] tracking-wide uppercase font-semibold"
-          style={{ color: "var(--color-primary)" }}
-        >
-          · הסקציה הזאת בשבילכם ·
-        </span>
-        <span className="h-px flex-1 max-w-16 bg-primary/30" />
-      </motion.div>
-
       <motion.h2
         className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-center mb-16 text-foreground leading-tight max-w-3xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
