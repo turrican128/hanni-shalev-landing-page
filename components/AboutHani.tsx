@@ -18,29 +18,49 @@ export function AboutHani() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div
-            className="relative aspect-square rounded-2xl overflow-hidden shadow-organic"
-            style={{
-              background:
-                "linear-gradient(135deg, var(--color-cream) 0%, #E8E4C9 100%)",
-            }}
-          >
-            {!imageFailed && (
-              <img
-                src={assetUrl("/about/hani-shalev.jpeg")}
-                alt="חני שלו - מייסדת קפואים מהבית"
-                className="absolute inset-0 w-full h-full object-cover"
-                onError={() => setImageFailed(true)}
-              />
-            )}
-            {imageFailed && (
-              <div
-                className="absolute inset-0 flex items-center justify-center font-assistant text-sm"
-                style={{ color: "rgba(45, 90, 39, 0.5)" }}
-              >
-                תמונה של חני
-              </div>
-            )}
+          <div className="relative">
+            {/* Accent shape behind photo — sage green, offset & rotated */}
+            <motion.div
+              className="absolute inset-0 rounded-2xl"
+              style={{
+                background: "var(--color-secondary)",
+                transform: "rotate(-3deg)",
+                insetInlineStart: "8px",
+                top: "8px",
+                opacity: 0.4,
+              }}
+              initial={{ opacity: 0, rotate: 0 }}
+              whileInView={{ opacity: 0.4, rotate: -3 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              aria-hidden
+            />
+            <div
+              className="relative aspect-square rounded-2xl overflow-hidden shadow-organic"
+              style={{
+                background:
+                  "linear-gradient(135deg, var(--color-cream) 0%, #E8E4C9 100%)",
+                border: "3px solid white",
+                outline: "1px solid rgba(45, 90, 39, 0.1)",
+              }}
+            >
+              {!imageFailed && (
+                <img
+                  src={assetUrl("/about/hani-shalev.jpeg")}
+                  alt="חני שלו - מייסדת קפואים מהבית"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  onError={() => setImageFailed(true)}
+                />
+              )}
+              {imageFailed && (
+                <div
+                  className="absolute inset-0 flex items-center justify-center font-assistant text-sm"
+                  style={{ color: "rgba(45, 90, 39, 0.5)" }}
+                >
+                  תמונה של חני
+                </div>
+              )}
+            </div>
           </div>
         </motion.div>
 

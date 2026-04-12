@@ -27,52 +27,65 @@ export function ProductCard({
       href={href}
       target={target}
       rel={rel}
-      className="group block overflow-hidden rounded-2xl bg-white border transition-all duration-200 hover:-translate-y-1"
+      className="group block rounded-2xl bg-white border transition-all duration-300 hover:-translate-y-1"
       style={{
         borderColor: "rgba(45, 90, 39, 0.1)",
         fontFamily: "'Heebo', sans-serif",
+        boxShadow: "var(--shadow-organic)",
       }}
       onMouseEnter={(e) => {
         e.currentTarget.style.borderColor = "var(--color-primary)";
+        e.currentTarget.style.boxShadow = "var(--shadow-organic-lg)";
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.borderColor = "rgba(45, 90, 39, 0.1)";
+        e.currentTarget.style.boxShadow = "var(--shadow-organic)";
       }}
     >
-      {/* Image area */}
-      <div
-        className="relative flex items-center justify-center"
-        style={{
-          aspectRatio: isMini ? "1 / 1" : "4 / 5",
-          background: "linear-gradient(135deg, #F5F5DC, #E8E4C9)",
-          color: "rgba(45, 90, 39, 0.3)",
-          fontSize: isMini ? "2.5rem" : "3rem",
-        }}
-        aria-hidden={hasImage ? undefined : true}
-      >
-        {hasImage ? (
-          <img
-            src={assetUrl(`/products/${product.imageFilename}`)}
-            alt={product.name}
-            loading={eager ? undefined : "lazy"}
-            decoding="async"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-        ) : (
-          <>
-            <span>{product.emoji}</span>
-            <span
-              className="font-assistant absolute bottom-2 left-1/2 -translate-x-1/2 text-[10px] tracking-wider"
-              style={{ color: "rgba(45, 90, 39, 0.5)" }}
-            >
-              תמונה בקרוב
-            </span>
-          </>
-        )}
+      {/* Image area with artisan frame */}
+      <div className="relative p-2.5 pb-0">
+        {/* Rotated background shape — artisan "hand-placed" feel */}
         <div
+          className="absolute inset-2 rounded-xl transition-transform duration-500 group-hover:rotate-0"
+          style={{
+            background: "linear-gradient(135deg, var(--color-cream) 0%, var(--color-secondary) 20%, var(--color-cream) 100%)",
+            transform: "rotate(-2deg)",
+            opacity: 0.5,
+          }}
           aria-hidden
-          className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#F5F5DC]/60"
         />
+        <div
+          className="relative overflow-hidden rounded-xl flex items-center justify-center"
+          style={{
+            aspectRatio: isMini ? "1 / 1" : "4 / 5",
+            background: "linear-gradient(135deg, #F5F5DC, #E8E4C9)",
+            color: "rgba(45, 90, 39, 0.3)",
+            fontSize: isMini ? "2.5rem" : "3rem",
+            border: "2px solid var(--color-cream)",
+            outline: "1px solid rgba(45, 90, 39, 0.12)",
+          }}
+          aria-hidden={hasImage ? undefined : true}
+        >
+          {hasImage ? (
+            <img
+              src={assetUrl(`/products/${product.imageFilename}`)}
+              alt={product.name}
+              loading={eager ? undefined : "lazy"}
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            />
+          ) : (
+            <>
+              <span>{product.emoji}</span>
+              <span
+                className="font-assistant absolute bottom-2 left-1/2 -translate-x-1/2 text-[10px] tracking-wider"
+                style={{ color: "rgba(45, 90, 39, 0.5)" }}
+              >
+                תמונה בקרוב
+              </span>
+            </>
+          )}
+        </div>
       </div>
 
       {/* Body */}
