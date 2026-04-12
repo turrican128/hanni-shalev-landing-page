@@ -19,7 +19,7 @@ export function SiteHeader() {
         {/* Right: Brand logo */}
         <a href="#hero" className="block select-none" aria-label="קפואים מהבית - חזרה לראש העמוד">
           <img
-            src={assetUrl("/brand/logo_transparent.png")}
+            src={assetUrl("/brand/logo.png")}
             alt="קפואים מהבית"
             width={520}
             height={312}

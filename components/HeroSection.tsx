@@ -34,16 +34,20 @@ export function HeroSection() {
 
       <div className="relative z-10 max-w-3xl mx-auto w-full">
         {/* Brand logo — hero centerpiece */}
-        <motion.img
-          src={assetUrl("/brand/logo_transparent.png")}
-          alt="קפואים מהבית"
-          width={520}
-          height={312}
-          className="mx-auto mb-4 h-32 md:h-40 w-auto"
+        <motion.div
+          className="mx-auto mb-4 w-fit rounded-3xl bg-white/80 p-4 shadow-organic backdrop-blur-sm"
           initial={{ opacity: 0, y: -16, scale: 0.96 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-        />
+        >
+          <img
+            src={assetUrl("/brand/logo.png")}
+            alt="קפואים מהבית"
+            width={520}
+            height={312}
+            className="h-32 md:h-40 w-auto"
+          />
+        </motion.div>
 
         {/* Tiny tagline */}
         <motion.div
