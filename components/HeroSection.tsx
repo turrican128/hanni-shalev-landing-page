@@ -58,7 +58,7 @@ export function HeroSection() {
         >
           <span className="h-px w-10 bg-primary/30" />
           <span className="font-assistant text-[12px] tracking-wide uppercase text-primary font-semibold">
-            · יצרנים קטנים · כחול־לבן · איכות ·
+            ❄ יצרנים קטנים ❄ כחול־לבן ❄ איכות ❄
           </span>
           <span className="h-px w-10 bg-primary/30" />
         </motion.div>
@@ -84,7 +84,7 @@ export function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          עוגות, פסי קטו ומאפים בעבודת יד - ללא סוכר, ללא קמח, טעם של פעם.
+          עוגות, פסי קיטו ומאפים בעבודת יד - ללא סוכר, ללא קמח, טעם של פעם.
         </motion.p>
 
         {/* CTA pair */}
