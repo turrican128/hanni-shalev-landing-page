@@ -16,6 +16,8 @@ export interface Product {
   category: ProductCategory;
   tags: ProductTag[];
   imageFilename: string | null;
+  imageFit?: "cover" | "contain";
+  imagePosition?: string;
   emoji: string;
 }
 
@@ -80,7 +82,7 @@ export const PRODUCTS: Product[] = [
     price: 65,
     category: "savory",
     tags: ["ללא סוכר"],
-    imageFilename: "pizza-base-galit.webp",
+    imageFilename: "baked-pizza-crust.jpg",
     emoji: "🍕",
   },
   {
@@ -174,7 +176,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: "red-raspberry.webp",
+    imageFilename: "fetel_red_kafu.jpg",
     emoji: "🍓",
   },
   {
@@ -185,7 +187,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: "blueberries.webp",
+    imageFilename: "ochmaniot_blue_kafu.jpg",
     emoji: "🫐",
   },
   {
@@ -196,7 +198,7 @@ export const PRODUCTS: Product[] = [
     priceSuffix: "/ק״ג",
     category: "fruits",
     tags: [],
-    imageFilename: "black-raspberry.webp",
+    imageFilename: "fetel_black_kafu.jpg",
     emoji: "🖤",
   },
 ];

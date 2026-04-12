@@ -74,7 +74,8 @@ export function ProductCard({
               alt={product.name}
               loading={eager ? undefined : "lazy"}
               decoding="async"
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              className={`absolute inset-0 h-full w-full ${product.imageFit === "contain" ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
+              style={product.imagePosition ? { objectPosition: product.imagePosition } : undefined}
             />
           ) : (
             <>
