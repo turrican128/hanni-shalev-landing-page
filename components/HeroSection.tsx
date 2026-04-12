@@ -8,7 +8,7 @@ const PRESENT_IMAGES = [
   "present_a.jpeg",
   "present_b.jpeg",
   "present_c.jpeg",
-  "present_d.jpeg",
+  "present_e.jpeg",
 ];
 
 export function HeroSection() {
