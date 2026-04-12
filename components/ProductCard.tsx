@@ -9,6 +9,7 @@ interface ProductCardProps {
   href: string;
   target?: "_blank" | "_self";
   eager?: boolean;
+  showPrice?: boolean;
 }
 
 export function ProductCard({
@@ -17,6 +18,7 @@ export function ProductCard({
   href,
   target = "_blank",
   eager = false,
+  showPrice = true,
 }: ProductCardProps) {
   const isMini = variant === "mini";
   const rel = target === "_blank" ? "noopener noreferrer" : undefined;
@@ -57,7 +59,7 @@ export function ProductCard({
         <div
           className="relative overflow-hidden rounded-xl flex items-center justify-center"
           style={{
-            aspectRatio: isMini ? "1 / 1" : "4 / 5",
+            aspectRatio: isMini ? "1 / 1" : "3 / 4",
             background: "linear-gradient(135deg, #F5F5DC, #E8E4C9)",
             color: "rgba(45, 90, 39, 0.3)",
             fontSize: isMini ? "2.5rem" : "3rem",
@@ -110,20 +112,22 @@ export function ProductCard({
           </div>
         )}
 
-        <div
-          className="font-black block"
-          style={{
-            color: "var(--color-primary)",
-            fontSize: isMini ? "1.1rem" : "1.35rem",
-          }}
-        >
-          ₪{product.price}
-          {product.priceSuffix && (
-            <span className="text-xs font-bold me-1">
-              {product.priceSuffix}
-            </span>
-          )}
-        </div>
+        {showPrice && (
+          <div
+            className="font-black block"
+            style={{
+              color: "var(--color-primary)",
+              fontSize: isMini ? "1.1rem" : "1.35rem",
+            }}
+          >
+            ₪{product.price}
+            {product.priceSuffix && (
+              <span className="text-xs font-bold me-1">
+                {product.priceSuffix}
+              </span>
+            )}
+          </div>
+        )}
 
         {!isMini && product.tags.length > 0 && (
           <div className="flex gap-1.5 mt-2 flex-wrap">
