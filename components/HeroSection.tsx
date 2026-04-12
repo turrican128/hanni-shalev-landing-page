@@ -84,7 +84,7 @@ export function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          עוגות, פסי קטו ומאפים בעבודת יד — ללא סוכר, ללא קמח, טעם של פעם.
+          עוגות, פסי קטו ומאפים בעבודת יד - ללא סוכר, ללא קמח, טעם של פעם.
         </motion.p>
 
         {/* CTA pair */}

@@ -6,7 +6,7 @@ import { JOTFORM_URL, WHATSAPP_URL } from "@/lib/links";
 const STEPS = [
   "ממלאים את הטופס עם המוצרים שבחרתם",
   "מאשרים איסוף או משלוח בערי השרון",
-  "נכנסים למקפיא — ונהנים",
+  "נכנסים למקפיא - ונהנים",
 ];
 
 export function OrderCTA() {

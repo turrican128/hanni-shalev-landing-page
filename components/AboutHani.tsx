@@ -28,7 +28,7 @@ export function AboutHani() {
             {!imageFailed && (
               <img
                 src={assetUrl("/about/hani-shalev.jpeg")}
-                alt="חני שלו — מייסדת קפואים מהבית"
+                alt="חני שלו - מייסדת קפואים מהבית"
                 className="absolute inset-0 w-full h-full object-cover"
                 onError={() => setImageFailed(true)}
               />
@@ -63,19 +63,19 @@ export function AboutHani() {
           </div>
 
           <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl mb-6 leading-tight text-foreground">
-            אוכל שבא מהלב — ומיצרנים
+            אוכל שבא מהלב - ומיצרנים
             <br />
             שבוחרים כל פרט ביד.
           </h2>
 
           <p className="font-assistant text-base md:text-lg text-foreground/75 leading-relaxed mb-4">
-            התחלתי את קפואים מהבית כי רציתי שגם מי שבתזונה מיוחדת — קיטו, ללא
-            סוכר, סוכרתיים — יוכל פשוט ליהנות מקינוח טוב. לא &quot;מותר&quot;, לא
+            התחלתי את קפואים מהבית כי רציתי שגם מי שבתזונה מיוחדת - קיטו, ללא
+            סוכר, סוכרתיים - יוכל פשוט ליהנות מקינוח טוב. לא &quot;מותר&quot;, לא
             &quot;מותאם&quot;. טוב.
           </p>
           <p className="font-assistant text-base md:text-lg text-foreground/75 leading-relaxed mb-6">
             אני עובדת אישית עם כל יצרן ויצרנית, טועמת הכל לפני שהוא נכנס לקטלוג,
-            ומכניסה רק מוצרים שהייתי מגישה לילדים שלי. זה לא תכנון גדול — זה
+            ומכניסה רק מוצרים שהייתי מגישה לילדים שלי. זה לא תכנון גדול - זה
             סטנדרט.
           </p>
 
@@ -105,7 +105,7 @@ export function AboutHani() {
             className="font-assistant text-sm italic"
             style={{ color: "var(--color-primary)" }}
           >
-            — חני שלו, מייסדת
+            - חני שלו, מייסדת
           </div>
         </motion.div>
       </div>
