@@ -28,7 +28,7 @@ const AUDIENCES: Audience[] = [
 
 export function ProblemSection() {
   return (
-    <section id="audience" className="py-28 px-4 max-w-5xl mx-auto">
+    <section id="audience" className="py-16 px-4 max-w-5xl mx-auto">
       <motion.h2
         className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-center mb-16 text-foreground leading-tight max-w-3xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
