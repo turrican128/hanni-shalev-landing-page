@@ -70,10 +70,8 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
         >
-          סוף סוף פינוק שאפשר
-          <br />
           <span style={{ color: "var(--color-primary)" }}>
-            לאכול בלב שקט.
+            יש לנו פינוק לכל אחד
           </span>
         </motion.h1>
 
@@ -84,7 +82,7 @@ export function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          עוגות, פסי קיטו ומאפים בעבודת יד - ללא סוכר, ללא קמח, טעם של פעם.
+          פינוקים קלאסיים לכל המשפחה ופינוקים דלי פחמימה קטוגניים
         </motion.p>
 
         {/* CTA pair */}
