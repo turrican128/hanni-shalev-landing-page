@@ -91,6 +91,7 @@ export function ProductsSection() {
                     product={product}
                     variant="full"
                     href={JOTFORM_URL}
+                    showPrice={false}
                   />
                 ))}
               </div>
