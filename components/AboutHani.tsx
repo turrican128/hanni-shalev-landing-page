@@ -85,7 +85,7 @@ export function AboutHani() {
           <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl mb-6 leading-tight text-foreground">
             אוכל שבא מהלב - ומיצרנים
             <br />
-            שבוחרים כל פרט ביד.
+            שבוחרים כל פרט בעבודת יד.
           </h2>
 
           <p className="font-assistant text-base md:text-lg text-foreground/75 leading-relaxed mb-4">
