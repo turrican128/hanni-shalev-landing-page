@@ -4,7 +4,7 @@
 
 Static RTL Hebrew landing page for **קפואים מהבית** — a small Israeli business selling handmade frozen food from small producers (including keto and diabetic-friendly categories). The page showcases the brand and sends visitors to an external JotForm order form and a WhatsApp contact.
 
-Owner: חני שלו. Delivery area: ערי השרון (plus pickup).
+Owner: חני שלו. Fulfillment: self-pickup from Kfar Saba, by prior coordination.
 
 ## Tech Stack
 
