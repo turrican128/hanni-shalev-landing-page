@@ -64,17 +64,20 @@ export function WhyUsSection() {
         {VALUES.map((value, i) => (
           <motion.div
             key={value.title}
-            className="rounded-2xl p-7 bg-white transition-all duration-300"
+            className="rounded-2xl p-7 transition-all duration-300 overflow-hidden"
             style={{
               border: "1px solid rgba(45, 90, 39, 0.1)",
+              borderTop: "3px solid var(--color-accent)",
+              background: "linear-gradient(to bottom, white 0%, var(--color-cream) 100%)",
+              boxShadow: "var(--shadow-organic)",
             }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.1, duration: 0.5 }}
             whileHover={{
-              borderColor: "var(--color-primary)",
-              y: -3,
+              y: -4,
+              boxShadow: "var(--shadow-organic-lg)",
             }}
           >
             <div className="text-4xl mb-4" aria-hidden>

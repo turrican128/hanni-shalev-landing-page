@@ -77,22 +77,35 @@ export function Testimonials() {
         {TESTIMONIALS.map((t, i) => (
           <motion.div
             key={t.name}
-            className="rounded-2xl p-7 bg-white transition-all duration-300 flex flex-col"
-            style={{ border: "1px solid rgba(45, 90, 39, 0.1)" }}
+            className="relative rounded-2xl p-7 transition-all duration-300 flex flex-col overflow-hidden"
+            style={{
+              border: "1px solid rgba(45, 90, 39, 0.1)",
+              borderTop: "3px solid var(--color-secondary)",
+              background: "linear-gradient(to bottom, white 0%, var(--color-cream) 100%)",
+              boxShadow: "var(--shadow-organic)",
+            }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.1, duration: 0.5 }}
             whileHover={{
-              borderColor: "var(--color-primary)",
-              y: -3,
+              y: -4,
+              boxShadow: "var(--shadow-organic-lg)",
             }}
           >
-            <p className="font-assistant text-sm md:text-base leading-relaxed text-foreground/80 mb-5 flex-1">
+            {/* Decorative quote mark */}
+            <span
+              className="absolute top-3 end-4 font-serif-display text-6xl leading-none pointer-events-none select-none"
+              style={{ color: "rgba(45, 90, 39, 0.07)" }}
+              aria-hidden
+            >
+              &ldquo;
+            </span>
+            <p className="font-assistant text-sm md:text-base leading-relaxed text-foreground/80 mb-5 flex-1 relative">
               &ldquo;{t.text}&rdquo;
             </p>
             <footer
-              className="pt-4"
+              className="pt-4 relative"
               style={{ borderTop: "1px solid rgba(45, 90, 39, 0.08)" }}
             >
               <div
