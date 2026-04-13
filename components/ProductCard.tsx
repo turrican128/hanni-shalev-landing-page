@@ -59,7 +59,7 @@ export function ProductCard({
         <div
           className="relative overflow-hidden rounded-xl flex items-center justify-center"
           style={{
-            aspectRatio: isMini ? "1 / 1" : "3 / 4",
+            aspectRatio: isMini ? "1 / 1" : "1 / 1",
             background: "linear-gradient(135deg, #F5F5DC, #E8E4C9)",
             color: "rgba(45, 90, 39, 0.3)",
             fontSize: isMini ? "2.5rem" : "3rem",
