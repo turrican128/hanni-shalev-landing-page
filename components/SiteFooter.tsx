@@ -1,6 +1,6 @@
 "use client";
 
-import { WHATSAPP_URL, WHATSAPP_DISPLAY, INSTAGRAM_URL } from "@/lib/links";
+import { WHATSAPP_URL, WHATSAPP_DISPLAY, INSTAGRAM_URL, FACEBOOK_URL } from "@/lib/links";
 
 export function SiteFooter() {
   return (
@@ -76,9 +76,16 @@ export function SiteFooter() {
                   Instagram
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-foreground/40">
+              <li className="flex items-center gap-2">
                 <span aria-hidden>📘</span>
-                <span>Facebook (בקרוב)</span>
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary"
+                >
+                  Facebook
+                </a>
               </li>
             </ul>
           </div>
