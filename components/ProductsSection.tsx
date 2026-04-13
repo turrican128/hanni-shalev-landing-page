@@ -11,7 +11,7 @@ import { JOTFORM_URL } from "@/lib/links";
 
 export function ProductsSection() {
   return (
-    <section id="products" className="py-16 px-4 max-w-6xl mx-auto">
+    <section id="products" className="py-10 px-4 max-w-6xl mx-auto">
       {/* Section label */}
       <motion.div
         className="flex items-center justify-center gap-4 mb-6"

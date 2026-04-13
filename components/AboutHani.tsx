@@ -8,7 +8,7 @@ export function AboutHani() {
   const [imageFailed, setImageFailed] = useState(false);
 
   return (
-    <section id="about" className="py-16 px-4 max-w-5xl mx-auto">
+    <section id="about" className="py-10 px-4 max-w-5xl mx-auto">
       <div className="grid grid-cols-1 md:grid-cols-5 gap-10 md:gap-14 items-center">
         {/* Photo — takes 2 of 5 columns on desktop, appears on right in RTL */}
         <motion.div
