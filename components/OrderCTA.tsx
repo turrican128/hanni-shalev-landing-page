@@ -11,7 +11,7 @@ const STEPS = [
 
 export function OrderCTA() {
   return (
-    <section id="order" className="py-10 px-4">
+    <section id="order" className="py-2 px-4">
       <motion.div
         className="mx-auto max-w-2xl rounded-3xl p-8 md:p-12 text-center shadow-organic"
         style={{

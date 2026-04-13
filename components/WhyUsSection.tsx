@@ -33,7 +33,7 @@ const VALUES: Value[] = [
 
 export function WhyUsSection() {
   return (
-    <section id="why-us" className="py-10 px-4 max-w-5xl mx-auto">
+    <section id="why-us" className="py-2 px-4 max-w-5xl mx-auto">
       {/* Section label */}
       <motion.div
         className="flex items-center justify-center gap-4 mb-6"
