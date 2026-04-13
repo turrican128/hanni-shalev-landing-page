@@ -36,7 +36,7 @@ const TESTIMONIALS: Testimonial[] = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-10 px-4 max-w-5xl mx-auto">
+    <section id="testimonials" className="py-2 px-4 max-w-5xl mx-auto">
       {/* Section label */}
       <motion.div
         className="flex items-center justify-center gap-4 mb-6"
